@@ -1,0 +1,17 @@
+.col17 {
+  flex: 0 0 calc(100% / 7);
+  max-width: calc(100% / 7);
+  text-align: center;
+}
+
+/* circle for day cells */
+.dayCircle {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* optional spacing tweaks */
+.row.g-0 { gap: 0; }
